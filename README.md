@@ -16,7 +16,6 @@ The work includes data cleaning, exploratory data analysis, visualization, time�
 
 ## Repository Structure
 
-```
 f1-mclaren-performance-analysis/
 ├── mclaren_f1_performance_analysis.ipynb   # Main analysis notebook
 ├── dashboard/
@@ -27,7 +26,6 @@ f1-mclaren-performance-analysis/
 │   └── mclaren_cleaned.csv                 # Output of cleandata.py
 ├── requirements.txt
 └── README.md
-```
 
 ## Data
 
@@ -111,7 +109,6 @@ Main features:
 
 ### Running the Dashboard Locally
 
-```
 # Clone the repository
 git clone https://github.com/<YOUR_USERNAME>/f1-mclaren-performance-analysis.git
 cd f1-mclaren-performance-analysis
@@ -131,14 +128,12 @@ python cleandata.py
 python run_dashboard.py
 # or
 # streamlit run app.py
-```
 
 ## Possible Extensions
 
 - Add basic predictive models, for example forecasting points from qualifying position or laps.
 - Extend the dashboard to include constructor comparisons beyond McLaren.
 - Deploy the Streamlit app to a cloud service and link the live app in this README.
-```
 
 ## Results (Example Highlights)
 
