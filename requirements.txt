@@ -1,0 +1,9 @@
+streamlit>=1.20
+pandas>=2.0
+numpy>=1.25
+plotly>=5.20
+xlsxwriter>=3.1
+openpyxl>=3.1
+matplotlib>=3.7
+seaborn>=0.13
+scikit-learn>=1.3
